@@ -6,14 +6,14 @@ export function WithdrawPage() {
     <article className="doc">
       <DocHeader
         title="Withdraw funds"
-        lead="Move equity out of your trading account, then bridge USDC from Arbitrum back toward your Starknet wallet."
+        lead="Move equity out of your trading account, then bridge USDC back to your Starknet wallet."
       />
 
       <section className="doc-section" id="overview">
         <h2>Overview</h2>
         <p>
-          Withdrawal is two stages: first from Hyperliquid trading to your Arbitrum address, then an optional bridge
-          from Arbitrum USDC to Starknet. CircuitX shows Arbitrum balances on Portfolio while funds are in transit.
+          Withdrawal is two stages: first out of your CircuitX trading balance, then an optional bridge back to
+          Starknet. Portfolio shows any in-transit balance until the bridge completes.
         </p>
       </section>
 
@@ -26,11 +26,11 @@ export function WithdrawPage() {
           </li>
           <li>
             <strong>Confirm the trading withdrawal</strong>
-            Funds settle to your Arbitrum trading address as USDC.
+            Funds leave your trading balance and appear as an in-transit balance on Portfolio.
           </li>
           <li>
-            <strong>Check the Arbitrum wallet card</strong>
-            Portfolio shows the transit balance until you bridge.
+            <strong>Check Portfolio</strong>
+            Review the transit card until you are ready to bridge back to Starknet.
           </li>
         </ol>
       </section>
@@ -38,12 +38,12 @@ export function WithdrawPage() {
       <section className="doc-section" id="bridge">
         <h2>Back to Starknet</h2>
         <p>
-          Bridging from Arbitrum requires a small amount of ETH on that address for gas. Approve and deposit when
-          prompted; CircuitX does not sponsor Arbitrum gas.
+          Use <code>Bridge</code> on the transit balance when you want USDC back in your Starknet wallet. Follow the
+          on-screen prompts to approve and complete the transfer.
         </p>
         <div className="callout">
-          <strong>Important</strong>
-          <p>If USDC is on Arbitrum but ETH is zero, top up ETH first, then use Bridge on the Arbitrum wallet card.</p>
+          <strong>Tip</strong>
+          <p>Keep a little STRK in your Starknet wallet for gas once funds return onchain.</p>
         </div>
       </section>
 

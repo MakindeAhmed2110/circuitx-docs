@@ -41,8 +41,8 @@ export function HomePage() {
       <section className="doc-section" id="what-you-can-do">
         <h2>What you can do</h2>
         <ul>
-          <li>Connect with email or an EVM wallet via Privy, then link your Starknet + trading accounts.</li>
-          <li>Deposit USDC or STRK from Starknet into your Hyperliquid trading balance.</li>
+          <li>Connect with email or a wallet via Privy, then link your Starknet + trading accounts.</li>
+          <li>Deposit USDC or STRK from Starknet into your CircuitX trading balance.</li>
           <li>Trade crypto, stocks, and TradFi perps with leverage.</li>
           <li>Withdraw trading funds and bridge USDC back toward Starknet when you are done.</li>
         </ul>

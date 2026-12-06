@@ -27,8 +27,8 @@ export function FaqPage() {
         </p>
         <h3>Where did my withdrawal go?</h3>
         <p>
-          Trading withdrawals land on Arbitrum first. Check the Arbitrum wallet card on Portfolio, then bridge to
-          Starknet when you have ETH for gas.
+          Trading withdrawals leave your trading balance first and may show as in-transit on Portfolio. Use Bridge when
+          you are ready to return USDC to your Starknet wallet.
         </p>
       </section>
 

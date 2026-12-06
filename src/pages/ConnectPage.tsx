@@ -13,8 +13,8 @@ export function ConnectPage() {
       <section className="doc-section" id="overview">
         <h2>Overview</h2>
         <p>
-          When you connect, CircuitX generates two linked accounts: a Starknet wallet for onchain funding, and an EVM
-          trading wallet used for perpetual positions. Log in the same way next time to recover the same pair.
+          When you connect, CircuitX generates two linked accounts: a Starknet wallet for onchain funding, and a
+          trading account used for perpetual positions. Log in the same way next time to recover the same pair.
         </p>
       </section>
 
@@ -31,7 +31,7 @@ export function ConnectPage() {
           </li>
           <li>
             <strong>Choose email or wallet</strong>
-            Continue with email OTP or an EVM wallet login through Privy.
+            Continue with email OTP or a supported wallet login through Privy.
           </li>
           <li>
             <strong>Wait for setup</strong>
@@ -51,8 +51,7 @@ export function ConnectPage() {
             <strong>Starknet wallet</strong> — holds STRK/USDC on Starknet. Used for deposits into trading.
           </li>
           <li>
-            <strong>Trading account</strong> — the Hyperliquid balance you trade with. Funded from Starknet via the
-            deposit bridge.
+            <strong>Trading account</strong> — the CircuitX balance you trade with. Funded from Starknet via deposit.
           </li>
         </ul>
         <div className="callout">
